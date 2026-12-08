@@ -8,11 +8,11 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="eurekaserver" />
-        <module name="gatewayserver" />
         <module name="cards" />
         <module name="common" />
         <module name="loans" />
         <module name="accounts" />
+        <module name="gateway" />
         <module name="customer" />
       </profile>
     </annotationProcessing>
