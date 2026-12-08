@@ -9,9 +9,9 @@
         <relativePath>../eazy-bom/pom.xml</relativePath>
     </parent>
     <groupId>com.eazybytes</groupId>
-    <artifactId>gatewayserver</artifactId>
+    <artifactId>gateway</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>gatewayserver</name>
+    <name>gateway</name>
     <description>Edge Server for Eazy Bank microservices</description>
 
     <dependencies>
@@ -29,11 +29,11 @@
             <optional>true</optional>
             <version>${lombok.version}</version>
         </dependency>
-        <dependency>
-            <groupId>io.projectreactor</groupId>
-            <artifactId>reactor-test</artifactId>
-            <scope>test</scope>
-        </dependency>
+<!--        <dependency>-->
+<!--            <groupId>io.projectreactor</groupId>-->
+<!--            <artifactId>reactor-test</artifactId>-->
+<!--            <scope>test</scope>-->
+<!--        </dependency>-->
     </dependencies>
 
 

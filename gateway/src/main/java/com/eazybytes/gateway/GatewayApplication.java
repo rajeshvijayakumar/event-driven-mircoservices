@@ -1,4 +1,4 @@
-package com.eazybytes.gatewayserver;
+package com.eazybytes.gateway;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -9,10 +9,10 @@ import org.springframework.context.annotation.Bean;
 import java.time.LocalDateTime;
 
 @SpringBootApplication
-public class GatewayServerApplication {
+public class GatewayApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(GatewayServerApplication.class, args);
+        SpringApplication.run(GatewayApplication.class, args);
     }
 
     @Bean
