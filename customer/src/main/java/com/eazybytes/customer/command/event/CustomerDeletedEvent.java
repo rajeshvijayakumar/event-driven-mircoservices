@@ -6,6 +6,6 @@ import lombok.Data;
 @Data
 public class CustomerDeletedEvent {
 
-    private final String customerId;
-    private final boolean activeSw;
+    private String customerId;
+    private boolean activeSw;
 }

@@ -24,7 +24,7 @@ import java.util.UUID;
 @RequiredArgsConstructor
 public class CustomerCommandController {
 
-    private CommandGateway commandGateway;
+    private final CommandGateway commandGateway;
 
     @PostMapping("/create")
     public ResponseEntity<ResponseDto> createCustomer(@Valid @RequestBody CustomerDto customerDto) {
@@ -47,7 +47,7 @@ public class CustomerCommandController {
     public ResponseEntity<ResponseDto> updateCustomerDetails(@Valid @RequestBody CustomerDto customerDto) {
 
         UpdateCustomerCommand updateCustomerCommand = UpdateCustomerCommand.builder()
-                .customerId(UUID.randomUUID().toString())
+                .customerId(customerDto.getCustomerId())
                 .email(customerDto.getEmail())
                 .mobileNumber(customerDto.getMobileNumber())
                 .name(customerDto.getName())
