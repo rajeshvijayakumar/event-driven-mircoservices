@@ -17,7 +17,6 @@ import org.axonframework.modelling.command.AggregateLifecycle;
 import org.axonframework.spring.stereotype.Aggregate;
 import org.springframework.beans.BeanUtils;
 
-import java.util.List;
 import java.util.Optional;
 
 @Aggregate
@@ -58,7 +57,10 @@ public class CustomerAggregate {
 
     @CommandHandler
     public void handle(UpdateCustomerCommand updateCustomerCommand){
-
+        /*List<?>   commands = eventStore.readEvents(updateCustomerCommand.getCustomerId()).asStream().toList();
+        if(commands.isEmpty()) {
+            throw new ResourceNotFoundException("Customer", "customerId", updateCustomerCommand.getCustomerId());
+        }*/
         CustomerUpdatedEvent customerUpdatedEvent = new CustomerUpdatedEvent();
         BeanUtils.copyProperties(updateCustomerCommand, customerUpdatedEvent);
         AggregateLifecycle.apply(customerUpdatedEvent);
